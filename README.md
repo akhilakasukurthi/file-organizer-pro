@@ -1,12 +1,20 @@
 # File Organizer PRO
 
-A Python GUI application that organizes files into folders automatically.
+A Python GUI application that automatically organizes files into folders.
 
 ## Features
 - Select any folder
-- Organize files automatically
-- Clean GUI
+- Automatically organize files
+- Simple GUI interface
 
-## Technology
-Python
-Tkinter
+## Tech Used
+- Python
+- Tkinter
+
+## How to Run
+
+1. Download the project
+2. Open in PyCharm
+3. Run:
+
+python main.py
